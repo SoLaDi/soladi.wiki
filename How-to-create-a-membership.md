@@ -1,6 +1,4 @@
-# HowTos Section
-
-## Create a new membership
+# How to create a membership
 
 1. Go to the memberships page
 
