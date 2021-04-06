@@ -1,4 +1,4 @@
 Welcome to the soladi wiki!
 
-
-Find some HowTos Here: 
+Content:
+* [HowTos](https://github.com/SoLaDi/soladi/wiki/HowTos)
